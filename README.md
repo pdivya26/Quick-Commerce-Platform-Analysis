@@ -59,6 +59,7 @@ quick-commerce-analysis/
 │   ├── platform_and_delivery_performance.png
 │   └── customer_and_revenue_insights.png
 │
+├── .gitignore
 └── README.md
 ```
 
